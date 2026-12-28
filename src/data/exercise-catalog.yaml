@@ -458,6 +458,11 @@
         - id: dumbbell-split-stance-overhead-press
           display_name: Dumbbell split stance overhead press
           image: dumbbell_split_stance_overhead_press.gif
+    - name: Bench - reverse
+      items:
+        - id: dumbbell-reverse-fly-bench
+          display_name: Dumbbell reverse fly bench 
+          image: dumbbell_reverse_fly_bench.avif
 
 - section: Carries
   items:
@@ -846,6 +851,11 @@
 
 - section: Back
   subsections:
+    - name: Roman Chair
+      items:
+        - id: back-extension-bench
+          display_name: Back extension (bench)
+          image: back_extension_bench.gif
     - name: Superman quad
       items:
         - id: superman-quad-alternating
