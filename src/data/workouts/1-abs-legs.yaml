@@ -19,13 +19,13 @@ plan:
         - step: { exercise_id: squat-bulgarian, reps: { prep_s: 10, reps_num: 8, rep_duration_s: 4 }, label: "R", weight: KB24kg}
         - step: { exercise_id: rest, duration_s: 10 }
 
-        - step: { exercise_id: back-extension-bench, reps: { prep_s: 10, reps_num: 10, rep_duration_s: 5 }, weight: KB16kg}
-        - step: { exercise_id: rest, duration_s: 10 }
+        - step: { exercise_id: back-extension-bench, reps: { prep_s: 10, reps_num: 10, rep_duration_s: 6 }, weight: KB16kg}
+        - step: { exercise_id: rest, duration_s: 8 }
 
         - step: { exercise_id: squat-bulgarian, reps: { prep_s: 10, reps_num: 8, rep_duration_s: 4 }, label: "L", weight: KB24kg, image_flip: true}
         - step: { exercise_id: rest, duration_s: 10 }
 
-        - step: { exercise_id: kettlebell-swing, reps: { prep_s: 10, reps_num: 30, rep_duration_s: 1.8 }, weight: KB12kg}
+        - step: { exercise_id: kettlebell-swing, reps: { prep_s: 10, reps_num: 30, rep_duration_s: 1.7 }, weight: KB12kg}
 
   - step: { exercise_id: rest, duration_s: 30 }
 

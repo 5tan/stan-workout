@@ -13,7 +13,7 @@ plan:
     steps: 
       - step: { exercise_id: dumbbell-bench-press, reps: { prep_s: 10, reps_num: 5, rep_duration_s: 4 }, label: "2x(2x5+b)", weight: 2x22kg}
       - step: { exercise_id: rest, duration_s: 10 }
-      - step: { exercise_id: dumbbell-lateral-rises, reps: { prep_s: 10, reps_num: 15, rep_duration_s: 4 }, weight: hex-7.5kg}
+      - step: { exercise_id: dumbbell-lateral-rises, reps: { prep_s: 10, reps_num: 8, rep_duration_s: 4 }, weight: hex-7.5kg}
 
   - step: { exercise_id: rest, duration_s: 70 }
 
@@ -25,7 +25,7 @@ plan:
       - step: { exercise_id: rest, duration_s: 10 }
       - step: { exercise_id: pushup-archer, reps: { prep_s: 10, reps_num: 6, rep_duration_s: 4 } }
       - step: { exercise_id: rest, duration_s: 10 }
-      - step: { exercise_id: dumbbell-reverse-fly-bench, reps: { prep_s: 10, reps_num: 10, rep_duration_s: 4 }, weight: hex-7.5kg}
+      - step: { exercise_id: dumbbell-reverse-fly-bench, reps: { prep_s: 10, reps_num: 10, rep_duration_s: 4 }, weight: 5kg}
       
 
   - step: { exercise_id: rest, duration_s: 70 }
